@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bojonegoro Data Center</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVIGASI
+    ========================== -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                BOJONEGORO DATA CENTER
+            </div>
+
+            <button id="menuToggle" class="menu-toggle" type="button" aria-label="Buka menu">
+                ☰
+            </button>
+
+            <ul id="navMenu" class="nav-menu nav-links">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#informasi">Informasi</a></li>
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#statistik">Statistik</a></li>
+                <li><a href="#data">Data Penduduk</a></li>
+                <li><a href="#infografis">Infografis</a></li>
+            </ul>
+
+            <button id="toggleTheme" class="btn-theme" type="button">
+                🌙 Mode Gelap
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- =========================
+         BERANDA
+    ========================== -->
+    <section id="beranda" class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Data Kependudukan Kabupaten Bojonegoro
+            </h1>
+
+            <p>
+                Mengenal perkembangan jumlah penduduk Kabupaten Bojonegoro
+                melalui informasi dan visualisasi data.
+            </p>
+
+            <a href="#statistik" class="btn">
+                Lihat Statistik
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         INFORMASI
+    ========================== -->
+    <section id="informasi" class="section">
+
+        <h2>Informasi Umum</h2>
+
+        <p>
+            Website ini menyajikan perkembangan jumlah penduduk Kabupaten Bojonegoro
+            berdasarkan rekapitulasi 6 tahunan (<strong>2018–2023</strong>) yang mencakup
+            <strong>28 kecamatan</strong>, dilengkapi statistik utama, grafik tren,
+            tabel interaktif, infografis, serta ekspor CSV.
+        </p>
+
+        <div class="detail-grid">
+            <div class="detail-card">
+                <span>Cakupan Wilayah</span>
+                <strong>28 Kecamatan</strong>
+                <p>Agregat kabupaten dihitung dari penjumlahan seluruh kecamatan.</p>
+            </div>
+            <div class="detail-card">
+                <span>Kenaikan Kumulatif</span>
+                <strong>+38.723 Jiwa (+2,92%)</strong>
+                <p>Dari 1.324.335 (2018) menjadi 1.363.058 (2023).</p>
+            </div>
+            <div class="detail-card">
+                <span>Rata-rata Penambahan</span>
+                <strong>7.745 Jiwa / Tahun</strong>
+                <p>Pertumbuhan tahunan tertinggi terjadi pada 2023 (0,92%).</p>
+            </div>
+            <div class="detail-card">
+                <span>Indikator &amp; Fitur</span>
+                <strong>Gender, Pencarian &amp; CSV</strong>
+                <p>Filter tahun, pengurutan, mode gelap/terang, dan unduh CSV (UTF-8).</p>
+            </div>
+        </div>
+
+        <ul class="detail-list">
+            <li><strong>Metodologi:</strong> Penambahan dihitung dari selisih total tahun berjalan terhadap tahun sebelumnya; persentase pertumbuhan dibulatkan 2 desimal.</li>
+            <li><strong>Kelengkapan Data:</strong> Tahun 2018 menjadi titik awal pengamatan sehingga penambahan dan pertumbuhan tahunan bernilai kosong (<code>-</code>).</li>
+        </ul>
+
+    </section>
+
+
+    <!-- =========================
+         PROFIL
+    ========================== -->
+    <section id="profil" class="section">
+
+        <h2>Profil Bojonegoro</h2>
+
+        <p>
+            Kabupaten Bojonegoro berada di Provinsi Jawa Timur dan memiliki
+            <strong>1.363.058 jiwa</strong> pada tahun 2023 (<strong>684.317 laki-laki</strong>
+            dan <strong>678.741 perempuan</strong>).
+        </p>
+
+        <div class="detail-grid">
+            <div class="detail-card">
+                <span>Komposisi Gender (2023)</span>
+                <strong>50,20% L / 49,80% P</strong>
+                <p>Rasio jenis kelamin sekitar 100,82 laki-laki per 100 perempuan.</p>
+            </div>
+            <div class="detail-card">
+                <span>Kecamatan Terpadat (2023)</span>
+                <strong>Bojonegoro (88.449)</strong>
+                <p>Diikuti Dander (87.386) dan Kedungadem (85.289).</p>
+            </div>
+            <div class="detail-card">
+                <span>Populasi Terkecil (2023)</span>
+                <strong>Ngambon (11.944)</strong>
+                <p>Diikuti Kedewan (13.747) dan Bubulan (15.700).</p>
+            </div>
+        </div>
+
+        <ul class="detail-list">
+            <li><strong>Pola Sebaran:</strong> Persebaran penduduk terkonsentrasi di kawasan pusat kota dan koridor penghubung, sementara wilayah perbukitan/barat daya memiliki jumlah lebih kecil.</li>
+            <li><strong>Peran Portal:</strong> Menyediakan rujukan ringkas untuk memantau dinamika demografi antar-kecamatan dan antar-tahun.</li>
+        </ul>
+
+    </section>
+
+
+    <!-- =========================
+         COMPANY PROFILE
+    ========================== -->
+    <section id="company" class="section company-section">
+
+        <div class="company-hero-strip">
+            <div>
+                <span class="company-eyebrow">PROFIL PORTAL</span>
+                <h2>Tentang Bojonegoro Data Center</h2>
+                <p class="company-lead">
+                    Bojonegoro Data Center merupakan konsep portal informasi digital yang
+                    berfokus pada penyajian data kependudukan Kabupaten Bojonegoro secara
+                    terstruktur, transparan, dan mudah dipahami publik.
+                </p>
+            </div>
+            <div class="company-meta-pill">
+                <span>Fokus Utama</span>
+                <strong>Demografi 2018–2023</strong>
+            </div>
+        </div>
+
+        <div class="vm-grid">
+            <article class="vm-card vm-visi">
+                <div class="vm-card-top">
+                    <span class="vm-badge">01</span>
+                    <h3>Visi</h3>
+                </div>
+                <p>
+                    Menjadi platform informasi digital yang informatif, terpercaya, dan
+                    mudah diakses sebagai rujukan awal analisis kependudukan daerah.
+                </p>
+            </article>
+
+            <article class="vm-card vm-misi">
+                <div class="vm-card-top">
+                    <span class="vm-badge">02</span>
+                    <h3>Misi</h3>
+                </div>
+                <ul class="vm-list">
+                    <li>Menyajikan rekapitulasi data penduduk secara sistematis dan konsisten.</li>
+                    <li>Mengolah angka mentah menjadi ringkasan, tabel, dan analisis yang jelas.</li>
+                    <li>Mengembangkan visualisasi data berbasis teknologi yang responsif dan inklusif.</li>
+                </ul>
+            </article>
+        </div>
+
+        <div class="pillars-grid">
+            <div class="pillar-item">
+                <strong>Sistematis</strong>
+                <span>Struktur data tahunan &amp; gender yang rapi.</span>
+            </div>
+            <div class="pillar-item">
+                <strong>Aksesibel</strong>
+                <span>Pencarian, filter, ekspor CSV, serta mode terang &amp; gelap.</span>
+            </div>
+            <div class="pillar-item">
+                <strong>Visual</strong>
+                <span>Grafik tren, pertumbuhan, dan infografis ringkas.</span>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         DASHBOARD UTAMA
+    ========================== -->
+    <section id="statistik" class="dashboard">
+
+        <!-- JUDUL DASHBOARD -->
+        <div class="dashboard-heading">
+
+            <div>
+                <span class="dashboard-label">
+                    PUSAT INFORMASI DATA
+                </span>
+
+                <h2>Dashboard Kependudukan</h2>
+
+                <p>
+                    Perkembangan jumlah penduduk Kabupaten Bojonegoro
+                    periode 2018–2023.
+                </p>
+            </div>
+
+            <div class="dashboard-year">
+
+                <span>Periode Data</span>
+
+                <strong>2018 - 2023</strong>
+
+            </div>
+
+        </div>
+
+
+        <!-- KARTU STATISTIK -->
+        <div class="dashboard-cards">
+
+            <div class="dashboard-card">
+
+                <div class="card-top">
+                    <span>Total Penduduk</span>
+                    <div class="card-icon">👥</div>
+                </div>
+
+                <h3 id="totalPenduduk">-</h3>
+
+                <p>Jumlah penduduk tahun 2023</p>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-top">
+                    <span>Penambahan Penduduk</span>
+                    <div class="card-icon">📈</div>
+                </div>
+
+                <h3 id="penambahanPenduduk">-</h3>
+
+                <p>Akumulasi periode 2018–2023</p>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-top">
+                    <span>Pertumbuhan Terakhir</span>
+                    <div class="card-icon">📊</div>
+                </div>
+
+                <h3 id="pertumbuhanPenduduk">-</h3>
+
+                <p>Pertumbuhan tahunan 2023</p>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-top">
+                    <span>Periode Pengamatan</span>
+                    <div class="card-icon">📅</div>
+                </div>
+
+                <h3>6 Tahun</h3>
+
+                <p>Data tahun 2018–2023</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- GRAFIK JUMLAH PENDUDUK -->
+        <div class="dashboard-panel">
+
+            <div class="panel-heading">
+
+                <div>
+                    <h3>Perkembangan Jumlah Penduduk</h3>
+
+                    <p>
+                        Perbandingan jumlah penduduk setiap tahun.
+                    </p>
+                </div>
+
+                <span class="panel-tag">
+                    2018–2023
+                </span>
+
+            </div>
+
+            <canvas id="grafikPenduduk" width="900" height="350"></canvas>
+
+        </div>
+
+
+        <!-- GRAFIK TAMBAHAN -->
+        <div class="dashboard-chart-grid">
+
+            <div class="dashboard-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h3>Penambahan Penduduk</h3>
+
+                        <p>
+                            Jumlah penambahan setiap tahun.
+                        </p>
+                    </div>
+
+                </div>
+
+                <canvas id="grafikPenambahan" width="600" height="300"></canvas>
+
+            </div>
+
+
+            <div class="dashboard-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h3>Pertumbuhan Penduduk</h3>
+
+                        <p>
+                            Persentase pertumbuhan tahunan.
+                        </p>
+                    </div>
+
+                </div>
+
+                <canvas id="grafikPertumbuhan" width="600" height="300"></canvas>
+
+            </div>
+
+        </div>
+
+
+        <!-- ANALISIS DATA -->
+        <div class="dashboard-panel analysis-panel">
+
+            <h3>Analisis Kependudukan</h3>
+
+            <div class="analysis-content">
+
+                <div class="analysis-icon">
+                    💡
+                </div>
+
+                <div id="analisisPenduduk">
+                    Ringkasan perkembangan penduduk akan ditampilkan di sini.
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SUMBER DATA -->
+        <div class="dashboard-source">
+
+            <span>ⓘ</span>
+
+            <p>
+                Sumber: Rekapitulasi Jumlah Penduduk Menurut Kecamatan
+                Kabupaten Bojonegoro (Laki-laki &amp; Perempuan), periode 2018–2023.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         DATA PENDUDUK
+    ========================== -->
+    <section id="data" class="section">
+
+        <h2>Data Penduduk Kabupaten Bojonegoro</h2>
+
+        <p>
+            Perbandingan jumlah penduduk (laki-laki dan perempuan),
+            penambahan, dan pertumbuhan setiap tahun.
+        </p>
+
+
+        <!-- TOMBOL UNDUH CSV -->
+        <div class="export-area">
+
+            <button id="btnExportCSV" class="btn-export" type="button">
+                ↓ Unduh Data CSV
+            </button>
+
+        </div>
+
+
+        <!-- PENCARIAN DAN FILTER -->
+        <div class="table-controls">
+
+            <div class="search-box">
+
+                <label for="cariPenduduk">
+                    Cari Tahun / Jumlah
+                </label>
+
+                <input
+                    type="search"
+                    id="cariPenduduk"
+                    placeholder="Cari tahun atau jumlah..."
+                >
+
+            </div>
+
+
+            <div class="filter-box">
+
+                <label for="filterTahun">
+                    Filter Tahun
+                </label>
+
+                <select id="filterTahun">
+                    <option value="semua">Semua Tahun</option>
+                </select>
+
+            </div>
+
+
+            <div class="sort-box">
+
+                <label for="urutkanData">
+                    Urutkan Data
+                </label>
+
+                <select id="urutkanData">
+                    <option value="terlama">Tahun Terlama</option>
+                    <option value="terbaru">Tahun Terbaru</option>
+                    <option value="tertinggi">Penduduk Terbesar</option>
+                    <option value="terendah">Penduduk Terkecil</option>
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <!-- JUMLAH DATA -->
+        <p id="jumlahData" class="table-info">
+            Memuat data...
+        </p>
+
+
+        <!-- TABEL PENDUDUK -->
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>No</th>
+                        <th>Tahun</th>
+                        <th>Laki-laki</th>
+                        <th>Perempuan</th>
+                        <th>Jumlah Penduduk</th>
+                        <th>Penambahan</th>
+                        <th>Pertumbuhan (%)</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="tabelPenduduk">
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         INFOGRAFIS
+    ========================== -->
+    <section id="infografis" class="section">
+
+        <h2>Infografis Kependudukan</h2>
+
+        <p>
+            Infografis menampilkan ringkasan perkembangan jumlah
+            penduduk Kabupaten Bojonegoro secara visual.
+        </p>
+
+        <div id="ringkasanInfografis" class="infografis-box">
+            Infografis akan ditampilkan di sini.
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer>
+
+        <p>&copy; <span id="tahunFooter">2026</span> Bojonegoro Data Center</p>
+
+        <p>
+            Portal Informasi Data Kependudukan Kabupaten Bojonegoro
+        </p>
+
+        <div class="footer-identity">
+            <p class="footer-credit">
+                <strong>Identitas Penyusun:</strong> NOVA JERY WIJAYA · NIM: 26101004 · Prodi Informatika · STT MUHAMMADIYAH AR FACHRUDDIN
+            </p>
+        </div>
+
+        <button id="backToTop" class="btn-top" type="button">
+            ↑ Kembali ke Atas
+        </button>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
